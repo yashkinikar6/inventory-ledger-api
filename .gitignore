@@ -1,2 +1,25 @@
+# ── Dependencies ─────────────────────────────────────────────
 node_modules/
-data.db
+
+# ── Environment Variables ─────────────────────────────────────
+.env
+
+# ── SQLite Database Files ─────────────────────────────────────
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# ── Logs ─────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+
+# ── OS / Editor Artifacts ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Test Coverage ─────────────────────────────────────────────
+coverage/
