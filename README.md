@@ -125,7 +125,7 @@ Terra_Insights_Backend/
 
 ---
 
-## Getting Started
+
 
 ### Prerequisites
 
@@ -390,33 +390,4 @@ The suite covers 12 integration tests (T1–T12):
 
 ---
 
-## Tech Stack
 
-| Package | Role |
-|---|---|
-| [Express.js](https://expressjs.com/) | HTTP framework |
-| [better-sqlite3](https://github.com/WiseLibs/better-sqlite3) | Synchronous SQLite driver |
-| [dotenv](https://github.com/motdotla/dotenv) | Environment variable loading |
-| [Jest](https://jestjs.io/) | Test runner |
-| [Supertest](https://github.com/ladjs/supertest) | HTTP assertion library |
-| [nodemon](https://nodemon.io/) | Dev auto-restart (devDependency) |
-
----
-
-## Folder Cleanup
-
-After the MVC refactor, the original `app/` directory (`app/index.js`, `app/server.js`, `app/validators.js`, `app/routes/`) is **no longer used** and can be safely deleted:
-
-```bash
-# Windows (PowerShell)
-Remove-Item -Recurse -Force app/
-
-# macOS / Linux
-rm -rf app/
-```
-
-The new entry point is `server.js` at the project root, and all source code lives under `src/`.
-
----
-
-<p align="center">Built with  for the Terra Insights platform</p>
